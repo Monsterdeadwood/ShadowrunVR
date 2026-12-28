@@ -1,5 +1,7 @@
 # Shadowrun (2007) VR
 
+> **[Download Shadowrun VR 0.1.29](https://github.com/Monsterdeadwood/ShadowrunVR/releases/download/v0.1.29/ShadowrunVR-0.1.29.zip)** · [Release notes](https://github.com/Monsterdeadwood/ShadowrunVR/releases/tag/v0.1.29)
+
 An experimental PCVR mod for the Windows version of *Shadowrun* (2007). It brings stereoscopic OpenXR, head tracking and tracked controller input to the original game.
 
 [Flat2VR Modding Discord](https://discord.gg/P4q9zt7ek) · [Report a playtest issue](https://github.com/Monsterdeadwood/ShadowrunVR/issues)
@@ -10,7 +12,7 @@ An experimental PCVR mod for the Windows version of *Shadowrun* (2007). It bring
 
 The prototype adds **Play VR** to the Shadowrun RE desktop launcher. It was developed against the 32-bit Windows game executable **1.1.1.0** with Shadowrun RE **1.5.1.1**. Testers need a compatible game installation and an active PC OpenXR runtime.
 
-This page documents the development preview. Playtest builds and setup instructions will be posted here when they are packaged for download.
+Connect the headset through Meta Horizon Link and extract the entire ZIP. Run `RUN.bat -Check` to check the installed game and 32-bit Meta OpenXR runtime. Start with `RUN.bat`. Keep the extracted folder so `RUN.bat -Rollback` can restore the DLL backup.
 
 ## What’s in the prototype
 
